@@ -33,3 +33,10 @@ software {
     print(p) //--> "Splizard"
 }
 ```
+
+## Type Literals
+```go
+type Point { x, y }
+
+var p = Point{2,3}
+```
