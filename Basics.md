@@ -1,10 +1,27 @@
 # Basics of i
 
-##Variables
+## Variables
 Variables can be created with the "var" keyword, just a warning: NO DECIMAL NUMBERS.
 ```go
 var n = 3
 var s = "string"
+```
+
+## Functions
+Types passed to a function can be identified by their type symbol eg. "" [] {} ||
+A lack of a symbol means the argument or return value is numeric.
+```
+function add(a,b) n {
+    return a+b
+}
+function printchars(""s) {
+    for char in s
+        print(char)
+    end
+}
+function hello() "" {
+    return "hello"
+}
 ```
 
 ## If statements
