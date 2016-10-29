@@ -19,22 +19,22 @@ Return system arguments or environmental variables. Can also open sockets depend
 Open a pipe, close a pipe.  
 Provided string can be a URI to a file, network location or anything supported by the compile-target.
 
-# execute(text)
+## execute(text)
 Execute a system command, returns output.
 
-# delete(text)
+## delete(text)
 Deletes files.
 
-# link(text, number)
+## link(text, number)
 Link a string of text to a specific value.
 
-# connect(text)
+## connect(text)
 Retrieve the number associated with this piece of text.
 
-# len(array), len(text), len(number)
+## len(array), len(text), len(number)
 Return the length of a an array or piece of text. 
 
-# sort(array)
+## sort(array)
 Sort an array by smallest to largest.
 
 
