@@ -37,7 +37,7 @@ else
 end
 ```
 
-##Switch statements
+## Switch statements
 Switched in I are syntactic sugar for if-else chains. They are not faster (yet).
 Only numeric values are supported.
 ```go
@@ -51,7 +51,7 @@ switch expression {
 }
 ```
 
-##Loops
+## Loops
 The loop statement loops over the enclosed block of code an unspecified amount of times, it's up to you to break out of the loop when you need to.
 ```lua
 loop {
@@ -61,7 +61,7 @@ loop {
 }
 ```
 
-##For Loop
+## For Loop
 The for loop is more useful as it strictly specifies how many times the loop will run.
 ```lua
 for element in array
