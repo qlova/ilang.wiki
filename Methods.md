@@ -1,4 +1,4 @@
-#Methods in i
+# Methods in i
 
 The i programming language has a very different method style then other languages.  
 Methods in i behave similarly to function overloading.
