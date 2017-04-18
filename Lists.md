@@ -1,6 +1,6 @@
 i has support for lists of any type.
 
-To make an empty list:
+To make an empty list:  
 ```var l = []```
 
 Elements can be put inside of the list, all the elements in a list are required to be the same type.
