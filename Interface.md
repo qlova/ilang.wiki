@@ -5,7 +5,7 @@ interface Printable {
 }
 
 software {
-    var list has Printable(s)
+    var list = Printables()
     list += 1
     list += "Hello World"
     
