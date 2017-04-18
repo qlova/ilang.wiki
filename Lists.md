@@ -15,3 +15,8 @@ for element in l
     print(element)
 end 
 ```
+
+Lists can also be initialised literally.
+```
+var fruit = ["Orange", "Apple", "Pear"]
+```
