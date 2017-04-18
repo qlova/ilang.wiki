@@ -13,22 +13,23 @@ In order to communicate between threads you need to use pipes or the Mailbox sys
 The MailBox system is a default pipe that connects your thread with its creator.
 ```lua
 function sendHelloWorld() {
-    mailbox("Hello World")
+    outbox("Hello World")
 }
 
 fork sendHelloWorld()
-print(mailbox())
+print(inbox())
 ```
 
 You can also create your own pipe.
 ```go
 function communicateWithMe(||channel) {
-    print("You sent me: ", channel())
-    channel("I sent you this")
+	var m = channel()
+    print("You sent me: ", m)
+    outbox("I sent you this")
 }
 
 var p = ||
 fork communicateWithMe(p)
 p("Hello thread")
-print("Reply: ", p())
+print("Reply: ", inbox())
 ```
