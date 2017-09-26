@@ -20,3 +20,11 @@ Lists can also be initialised literally.
 ```
 var fruit = ["Orange", "Apple", "Pear"]
 ```
+
+In order to add a list to a type, you do this in the type definition:
+```
+type MyType {
+    .."" fruit
+}
+```
+Any type can be defined as a list, simply prefix the type's symbol with two dots.
