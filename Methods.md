@@ -22,6 +22,16 @@ method text(Custom) "" {
 ```
 Calling text(Custom()) will return "custom".
 
+## Multiple Arguments.
+For methods with arguments, they are supported with the following syntax:
+```
+method Custom.print(""s) {
+    print(s)
+}
+
+Custom().print("hello feature")
+```
+
 ## MetaMethods
 i has a few meta methods which extend the functionality of your type.
 
@@ -45,14 +55,4 @@ method run(Runnable) {
 
 var r = Runnable()
 r() --> "running runnable"
-```
-
-## Multiple Arguments.
-For methods with arguments, they are supported with the following syntax:
-```
-method Custom.print(""s) {
-    print(s)
-}
-
-Custom().print("hello feature")
 ```
