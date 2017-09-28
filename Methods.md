@@ -48,7 +48,7 @@ r() --> "running runnable"
 ```
 
 ## Multiple Arguments.
-For methods with arguments, they may be supported in the future with the following syntax:
+For methods with arguments, they are supported with the following syntax:
 ```
 method Custom.print(""s) {
     print(s)
