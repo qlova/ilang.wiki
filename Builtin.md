@@ -25,16 +25,13 @@ Execute a system command, returns output.
 ## delete(text)
 Deletes files.
 
-## link(text, number)
-Link a string of text to a specific value.
-
-## connect(text)
-Retrieve the number associated with this piece of text.
-
 ## len(array), len(text), len(number)
 Return the length of a an array or piece of text. 
 
 ## sort(array)
 Sort an array by smallest to largest.
+
+## swap(a, b)
+Swaps two local variables of the same type.
 
 
