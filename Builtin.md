@@ -34,4 +34,6 @@ Sort an array by smallest to largest.
 ## swap(a, b)
 Swaps two local variables of the same type.
 
+## save(t)
+Returns text that represents the state of the type. The state can be loaded by the type by calling the type with the text as its argument.
 
