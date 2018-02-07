@@ -4,7 +4,7 @@ generic join(a, b) {
 }
 
 software {
-    print(2, 3)
-    print("Hello ", "Generics!")
+    print(join(2, 3))
+    print(join("Hello ", "Generics!"))
 }
 ```
