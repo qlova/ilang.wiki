@@ -1,0 +1,18 @@
+There is limited type reflection in I. 
+Usertypes can have their elements inspected.
+
+```go
+type Animal {
+	""Name
+	""Type
+	NumberOfLegs
+}
+
+software {
+	var dog = Animal{"Dog", "Mammal", 4}
+
+	for member in Animal
+		print(member, ": ", dog.member)
+	end
+}
+```
