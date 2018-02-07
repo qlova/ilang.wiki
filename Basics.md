@@ -1,7 +1,7 @@
 # Basics of i
 
 ## Variables
-Variables can be created with the "var" keyword, just a warning: NO DECIMAL NUMBERS.
+Variables can be created with the "var" keyword.
 ```go
 var n = 3
 var s = "string"
