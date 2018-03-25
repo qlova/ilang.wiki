@@ -1,15 +1,15 @@
 An interface in the i programming language will be similar to the ones found in the Go programming language.
 ```
-interface Printable {
+type Printable ?{
     text() ""
 }
 
 software {
-    var list = Printables()
-    list += 1
-    list += "Hello World"
+    var l = Printable()
+    l += 1
+    l += "Hello World"
     
-    for item in list
+    for item in l
         print(item)
     end
 }
