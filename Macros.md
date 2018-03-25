@@ -1,4 +1,4 @@
-Patterns are like macros or inline functions, they allow a form of metaprogramming.
+Macros or inline functions, they allow a form of metaprogramming.
 ```
 macro firstprogram(message) {
     software {    
