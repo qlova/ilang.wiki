@@ -1,6 +1,6 @@
 Patterns are like macros or inline functions, they allow a form of metaprogramming.
 ```
-pattern firstprogram(message) {
+macro firstprogram(message) {
     software {    
         print(message)
     }
