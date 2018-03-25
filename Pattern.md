@@ -1,4 +1,4 @@
-An interface in the i programming language will be similar to the ones found in the Go programming language.
+An a pattern denotes a type of computer-interface to an unknown type.
 ```
 type Printable ?{
     text() ""
