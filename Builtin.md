@@ -14,10 +14,12 @@ Return a copy of an array instead of a reference.
 
 ## load(number), load(string)
 Return system arguments or environmental variables. Can also open sockets depending on your target.
+See https://github.com/Qlova/uct/blob/master/doc/uri.md
 
 ## open(text), close(pipe)
 Open a pipe, close a pipe.  
-Provided string can be a URI to a file, network location or anything supported by the compile-target.
+Provided string can be a URI to a file, network location or anything supported by the compile-target.|
+See https://github.com/Qlova/uct/blob/master/doc/uri.md
 
 ## execute(text)
 Execute a system command, returns output.
