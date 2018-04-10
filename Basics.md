@@ -1,7 +1,7 @@
 # Basics of i
 
 ## Variables
-Variables can be created with the "var" keyword.
+Variables can be created with the "var" keyword. When using i, variables must be declared.
 ```go
 var n = 3
 var s = "string"
