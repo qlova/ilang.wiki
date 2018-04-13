@@ -71,16 +71,16 @@ for element in array
     end
 end
 
-for id, value in array
-    print(id, ":", element)
+for value in array
+    print(i, ":", element)
 end
 
-for n over [0, 10]
+for each 0 to 10
     print(n)
 end
 
-for id over array
-    print(id)
+for each in array
+    print(i)
 end
 ```
 
