@@ -72,7 +72,7 @@ for element in array
 end
 
 for value in array
-    print(i, ":", element)
+    print(i, ":", value)
 end
 
 for each 0 to 10
