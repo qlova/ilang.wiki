@@ -76,7 +76,7 @@ for value in array
 end
 
 for each 0 to 10
-    print(n)
+    print(i)
 end
 
 for each in array
