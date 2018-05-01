@@ -1,7 +1,7 @@
 i has support for lists of any type.
 
 To make an empty list:  
-```var l = []```
+```l = []```
 
 Elements can be put inside of the list, all the elements in a list are required to be the same type.
 ```
@@ -18,13 +18,13 @@ end
 
 Lists can also be initialised literally.
 ```
-var fruit = ["Orange", "Apple", "Pear"]
+fruit = ["Orange", "Apple", "Pear"]
 ```
 
 In order to add a list to a type, you do this in the type definition:
 ```
 type MyType {
-    .."" fruit
+   fruit = list.text()
 }
 ```
-Any type can be defined as a list, simply prefix the type's symbol with two dots.
+Any type can be defined as a list, simply use the type name after list dot.
