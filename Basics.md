@@ -1,15 +1,12 @@
 # Basics of i
 
 ## Variables
-Variables are type inferred
 ```go
 n = 3
 s = "string"
 ```
 
-## Functions
-Types passed to a function can be identified by their type symbol eg. "" [] {} ||
-A lack of a symbol means the argument or return value is numeric.
+## Concepts (aka Functions)
 ```
 concept add(a,b) {
     return a+b
