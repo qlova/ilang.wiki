@@ -3,23 +3,23 @@
 ## Variables
 Variables have to be declared with the "var" keyword.
 ```go
-var n = 3
-var s = "string"
+n = 3
+s = "string"
 ```
 
 ## Functions
 Types passed to a function can be identified by their type symbol eg. "" [] {} ||
 A lack of a symbol means the argument or return value is numeric.
 ```
-function add(a,b) n {
+concept add(a,b) {
     return a+b
 }
-function printchars(""s) {
+concept printchars(s) {
     for char in s
         print(char)
     end
 }
-function hello() "" {
+concept hello() {
     return "hello"
 }
 ```
@@ -29,26 +29,12 @@ If statements take numeric values, 0 is false, anything else is true.
 ```lua
 if expression
     print("expression is true!")
-elseif condition
+else if condition
     print("expression is false...")
     print("but condition is true!")
 else
     print("expression and condition are false...")
 end
-```
-
-## Switch statements
-Switched in I are syntactic sugar for if-else chains. They are not faster (yet).
-Only numeric values are supported.
-```go
-switch expression {
-    case 0
-        print("expression is zero")
-    case 1
-         print("expression is one")
-    default
-         print("expression is not one or zero")
-}
 ```
 
 ## Loops
@@ -84,11 +70,11 @@ for each in array
 end
 ```
 
-## Issues
-The issues block will run if there has been an error, the explanation mark is used to clear the status of any previous errors and that we are interested in future errors.
+## Errors
+The errors block will run if there has been an error.
 ```
-!var n = number("abc")
-issues {
+n = number("abc")
+errors {
     print("Could not convert abc to a number!")
 }
 ```
