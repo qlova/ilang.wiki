@@ -1,7 +1,7 @@
 # Basics of i
 
 ## Variables
-Variables have to be declared with the "var" keyword.
+Variables are type inferred
 ```go
 n = 3
 s = "string"
