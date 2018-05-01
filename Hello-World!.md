@@ -6,16 +6,7 @@ software {
 ```
 Graphical
 ```
-gui {
-    Hello World
-}
-```
-Grate Engine
-```
-import grate
-
-type Game {}
-method draw() {
-    draw(Text("Hello World!"))
+graphics {
+    display("Hello World")
 }
 ```
